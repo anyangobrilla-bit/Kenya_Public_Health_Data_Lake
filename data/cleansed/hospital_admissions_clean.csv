@@ -1,201 +1,210 @@
-admission_id,county,facility,disease,age,admission_date,status
-ADM-001,Kiambu,County Health Centre,Cholera,69,2026-03-07,Discharged
-ADM-002,Mombasa,County Health Centre,Typhoid,12,2026-03-16,Discharged
-ADM-003,Nakuru,County Health Centre,Cholera,25,2026-04-13,Critical
-ADM-004,Mombasa,Rural Medical Clinic,Cholera,52,2026-07-11,Admitted
-ADM-005,Mombasa,Rural Medical Clinic,Cholera,85,2026-09-09,Discharged
-ADM-006,Kisumu,Sub-County Hospital,Malaria,53,2026-08-14,Admitted
-ADM-007,Nakuru,Sub-County Hospital,Malaria,23,2026-10-21,Admitted
-ADM-008,Nakuru,Central Hospital,Malaria,16,2026-04-08,Admitted
-ADM-009,Nakuru,Central Hospital,Typhoid,57,2026-10-13,Admitted
-ADM-010,Mombasa,Sub-County Hospital,Diarrhoea,39,2026-09-06,Admitted
-ADM-011,Kiambu,Rural Medical Clinic,Cholera,53,2026-06-15,Discharged
-ADM-012,Nakuru,County Health Centre,Cholera,42,2026-01-30,Discharged
-ADM-013,Mombasa,Sub-County Hospital,Typhoid,58,2026-09-04,Discharged
-ADM-014,Kisumu,Central Hospital,Cholera,39,2026-04-16,Critical
-ADM-015,Kiambu,Rural Medical Clinic,Malaria,14,2026-02-20,Discharged
-ADM-016,Kisumu,Sub-County Hospital,Diarrhoea,5,2026-03-22,Discharged
-ADM-017,Kiambu,Sub-County Hospital,Respiratory Infection,35,2026-05-13,Discharged
-ADM-018,Mombasa,Rural Medical Clinic,Cholera,87,2026-10-12,Discharged
-ADM-019,Nairobi,Sub-County Hospital,Malaria,75,2026-05-18,Admitted
-ADM-020,Kiambu,Rural Medical Clinic,Respiratory Infection,18,2026-07-03,Admitted
-ADM-021,Kisumu,County Health Centre,Diarrhoea,76,2026-09-30,Discharged
-ADM-022,Mombasa,Rural Medical Clinic,Respiratory Infection,9,2026-03-10,Discharged
-ADM-023,Kiambu,Rural Medical Clinic,Malaria,74,2026-02-03,Discharged
-ADM-024,Nairobi,Rural Medical Clinic,Respiratory Infection,58,2026-09-19,Discharged
-ADM-025,Nairobi,Sub-County Hospital,Typhoid,17,2026-02-22,Discharged
-ADM-026,Nakuru,Sub-County Hospital,Respiratory Infection,7,2026-07-24,Discharged
-ADM-027,Nakuru,Rural Medical Clinic,Cholera,46,2026-05-06,Discharged
-ADM-028,Kisumu,Sub-County Hospital,Cholera,13,2026-08-23,Discharged
-ADM-029,Kiambu,Central Hospital,Typhoid,40,2026-02-12,Discharged
-ADM-030,Kiambu,Central Hospital,Malaria,42,2026-08-28,Discharged
-ADM-031,Nakuru,Sub-County Hospital,Cholera,9,2026-04-21,Discharged
-ADM-032,Kiambu,Sub-County Hospital,Diarrhoea,50,2026-09-06,Discharged
-ADM-033,Kiambu,Rural Medical Clinic,Cholera,27,2026-05-31,Admitted
-ADM-034,Nairobi,County Health Centre,Cholera,66,2026-07-02,Discharged
-ADM-035,Nakuru,Sub-County Hospital,Malaria,5,2026-04-05,Discharged
-ADM-036,Mombasa,Central Hospital,Respiratory Infection,29,2026-01-08,Admitted
-ADM-037,Nakuru,Rural Medical Clinic,Cholera,37,2026-07-03,Discharged
-ADM-038,Mombasa,Sub-County Hospital,Typhoid,38,2026-10-08,Admitted
-ADM-039,Nairobi,Central Hospital,Respiratory Infection,83,2026-07-14,Discharged
-ADM-040,Kisumu,Central Hospital,Diarrhoea,8,2026-07-14,Critical
-ADM-041,Kiambu,County Health Centre,Malaria,65,2026-06-04,Admitted
-ADM-042,Nairobi,Rural Medical Clinic,Diarrhoea,86,2026-04-03,Admitted
-ADM-043,Kiambu,Rural Medical Clinic,Respiratory Infection,17,2026-06-09,Admitted
-ADM-044,Kisumu,County Health Centre,Respiratory Infection,71,2026-03-02,Discharged
-ADM-045,Kisumu,County Health Centre,Respiratory Infection,89,2026-05-02,Discharged
-ADM-046,Nairobi,Rural Medical Clinic,Diarrhoea,45,2026-02-20,Admitted
-ADM-047,Kisumu,Rural Medical Clinic,Respiratory Infection,4,2026-10-04,Discharged
-ADM-048,Mombasa,Sub-County Hospital,Diarrhoea,36,2026-01-05,Admitted
-ADM-049,Kisumu,Sub-County Hospital,Respiratory Infection,70,2026-04-02,Discharged
-ADM-050,Kiambu,County Health Centre,Typhoid,31,2026-06-19,Discharged
-ADM-051,Kiambu,Sub-County Hospital,Respiratory Infection,19,2026-01-22,Discharged
-ADM-052,Kiambu,Central Hospital,Diarrhoea,61,2026-01-01,Discharged
-ADM-053,Kiambu,Sub-County Hospital,Cholera,54,2026-05-13,Discharged
-ADM-054,Mombasa,Sub-County Hospital,Respiratory Infection,39,2026-08-21,Discharged
-ADM-055,Nakuru,Central Hospital,Cholera,74,2026-01-12,Discharged
-ADM-056,Nairobi,County Health Centre,Typhoid,19,2026-02-15,Discharged
-ADM-057,Kiambu,Central Hospital,Malaria,39,2026-02-03,Discharged
-ADM-058,Kisumu,Sub-County Hospital,Typhoid,67,2026-03-19,Admitted
-ADM-059,Kiambu,County Health Centre,Respiratory Infection,45,2026-08-06,Discharged
-ADM-060,Kisumu,Sub-County Hospital,Cholera,13,2026-10-28,Discharged
-ADM-061,Kisumu,Central Hospital,Cholera,58,2026-03-14,Discharged
-ADM-062,Kiambu,Central Hospital,Diarrhoea,20,2026-10-09,Admitted
-ADM-063,Mombasa,Sub-County Hospital,Cholera,72,2026-09-06,Discharged
-ADM-064,Kisumu,Rural Medical Clinic,Diarrhoea,61,2026-02-16,Admitted
-ADM-065,Kisumu,Rural Medical Clinic,Malaria,39,2026-05-01,Critical
-ADM-066,Kiambu,Central Hospital,Respiratory Infection,1,2026-08-02,Discharged
-ADM-067,Kisumu,Central Hospital,Diarrhoea,3,2026-08-27,Discharged
-ADM-068,Kisumu,Rural Medical Clinic,Malaria,77,2026-02-25,Discharged
-ADM-069,Kiambu,Rural Medical Clinic,Cholera,62,2026-04-17,Discharged
-ADM-070,Kiambu,Sub-County Hospital,Cholera,63,2026-02-17,Discharged
-ADM-071,Nairobi,Sub-County Hospital,Malaria,25,2026-03-02,Critical
-ADM-072,Mombasa,Rural Medical Clinic,Cholera,56,2026-01-26,Discharged
-ADM-073,Mombasa,Sub-County Hospital,Malaria,33,2026-10-19,Discharged
-ADM-074,Kisumu,Sub-County Hospital,Diarrhoea,38,2026-09-14,Discharged
-ADM-075,Mombasa,County Health Centre,Diarrhoea,6,2026-01-08,Admitted
-ADM-076,Kisumu,Sub-County Hospital,Malaria,58,2026-04-23,Discharged
-ADM-077,Nairobi,Central Hospital,Diarrhoea,44,2026-09-10,Discharged
-ADM-078,Kiambu,Sub-County Hospital,Diarrhoea,45,2026-06-29,Critical
-ADM-079,Kiambu,Sub-County Hospital,Diarrhoea,32,2026-07-26,Admitted
-ADM-080,Kiambu,Rural Medical Clinic,Typhoid,45,2026-10-30,Discharged
-ADM-081,Mombasa,Central Hospital,Respiratory Infection,61,2026-05-07,Discharged
-ADM-082,Nairobi,Sub-County Hospital,Cholera,47,2026-02-25,Admitted
-ADM-083,Mombasa,Sub-County Hospital,Typhoid,21,2026-08-02,Discharged
-ADM-084,Mombasa,County Health Centre,Diarrhoea,80,2026-01-14,Discharged
-ADM-085,Nairobi,Sub-County Hospital,Malaria,85,2026-01-28,Discharged
-ADM-086,Nairobi,Sub-County Hospital,Diarrhoea,75,2026-03-19,Discharged
-ADM-087,Nairobi,County Health Centre,Respiratory Infection,36,2026-08-04,Admitted
-ADM-088,Nairobi,Rural Medical Clinic,Diarrhoea,19,2026-06-03,Critical
-ADM-089,Kiambu,Sub-County Hospital,Malaria,20,2026-01-14,Discharged
-ADM-090,Nakuru,County Health Centre,Respiratory Infection,57,2026-07-06,Discharged
-ADM-091,Nakuru,Central Hospital,Diarrhoea,18,2026-01-07,Discharged
-ADM-092,Nairobi,Rural Medical Clinic,Respiratory Infection,47,2026-01-03,Discharged
-ADM-093,Nakuru,Central Hospital,Cholera,49,2026-04-21,Admitted
-ADM-094,Nakuru,Central Hospital,Cholera,14,2026-08-26,Discharged
-ADM-095,Nairobi,County Health Centre,Diarrhoea,15,2026-08-27,Discharged
-ADM-096,Nakuru,Sub-County Hospital,Respiratory Infection,31,2026-10-01,Discharged
-ADM-097,Mombasa,County Health Centre,Malaria,1,2026-10-21,Discharged
-ADM-098,Kisumu,County Health Centre,Diarrhoea,54,2026-08-15,Discharged
-ADM-099,Kisumu,County Health Centre,Cholera,3,2026-01-15,Admitted
-ADM-100,Nairobi,County Health Centre,Cholera,16,2026-07-11,Discharged
-ADM-101,Kiambu,Rural Medical Clinic,Diarrhoea,87,2026-04-29,Admitted
-ADM-102,Nairobi,Sub-County Hospital,Respiratory Infection,57,2026-01-28,Discharged
-ADM-103,Kiambu,Central Hospital,Cholera,75,2026-07-21,Discharged
-ADM-104,Kisumu,Central Hospital,Respiratory Infection,12,2026-02-08,Discharged
-ADM-105,Nairobi,Sub-County Hospital,Cholera,74,2026-09-30,Admitted
-ADM-106,Mombasa,Central Hospital,Cholera,16,2026-08-19,Critical
-ADM-107,Nakuru,Sub-County Hospital,Typhoid,72,2026-03-27,Discharged
-ADM-108,Kiambu,Central Hospital,Cholera,76,2026-05-06,Discharged
-ADM-109,Nakuru,County Health Centre,Malaria,24,2026-10-27,Critical
-ADM-110,Nakuru,Central Hospital,Diarrhoea,28,2026-01-25,Discharged
-ADM-111,Nairobi,Sub-County Hospital,Diarrhoea,8,2026-05-25,Discharged
-ADM-112,Nakuru,Sub-County Hospital,Respiratory Infection,36,2026-01-13,Critical
-ADM-113,Mombasa,Sub-County Hospital,Cholera,8,2026-07-31,Discharged
-ADM-114,Nakuru,Sub-County Hospital,Malaria,58,2026-01-25,Discharged
-ADM-115,Nairobi,Sub-County Hospital,Respiratory Infection,60,2026-03-09,Discharged
-ADM-116,Mombasa,Rural Medical Clinic,Typhoid,50,2026-03-08,Discharged
-ADM-117,Kisumu,Rural Medical Clinic,Respiratory Infection,28,2026-08-21,Discharged
-ADM-118,Nakuru,Central Hospital,Respiratory Infection,41,2026-04-19,Admitted
-ADM-119,Nairobi,Sub-County Hospital,Cholera,64,2026-05-26,Discharged
-ADM-120,Kisumu,Central Hospital,Typhoid,27,2026-04-21,Discharged
-ADM-121,Kisumu,Sub-County Hospital,Respiratory Infection,63,2026-08-16,Discharged
-ADM-122,Kiambu,Sub-County Hospital,Malaria,17,2026-04-21,Discharged
-ADM-123,Mombasa,Rural Medical Clinic,Malaria,73,2026-02-03,Critical
-ADM-124,Nakuru,Rural Medical Clinic,Diarrhoea,33,2026-04-21,Discharged
-ADM-125,Nairobi,County Health Centre,Typhoid,84,2026-09-21,Discharged
-ADM-126,Kiambu,Rural Medical Clinic,Typhoid,77,2026-08-24,Admitted
-ADM-127,Mombasa,County Health Centre,Diarrhoea,29,2026-03-24,Discharged
-ADM-128,Kiambu,County Health Centre,Respiratory Infection,13,2026-02-11,Discharged
-ADM-129,Mombasa,County Health Centre,Typhoid,46,2026-04-11,Discharged
-ADM-130,Mombasa,County Health Centre,Malaria,35,2026-01-06,Discharged
-ADM-131,Nakuru,County Health Centre,Malaria,6,2026-06-29,Discharged
-ADM-132,Mombasa,Central Hospital,Cholera,82,2026-10-09,Discharged
-ADM-133,Kiambu,Rural Medical Clinic,Typhoid,69,2026-08-14,Admitted
-ADM-134,Mombasa,County Health Centre,Respiratory Infection,47,2026-08-17,Discharged
-ADM-135,Nakuru,Sub-County Hospital,Diarrhoea,25,2026-10-16,Discharged
-ADM-136,Nakuru,Rural Medical Clinic,Diarrhoea,66,2026-05-30,Discharged
-ADM-137,Kiambu,Rural Medical Clinic,Respiratory Infection,10,2026-10-04,Discharged
-ADM-138,Kisumu,County Health Centre,Cholera,56,2026-07-17,Admitted
-ADM-139,Kisumu,Central Hospital,Diarrhoea,30,2026-03-11,Discharged
-ADM-140,Mombasa,County Health Centre,Typhoid,5,2026-04-22,Discharged
-ADM-141,Nairobi,Central Hospital,Cholera,33,2026-01-04,Admitted
-ADM-142,Mombasa,Sub-County Hospital,Typhoid,65,2026-04-05,Discharged
-ADM-143,Kiambu,Rural Medical Clinic,Malaria,18,2026-06-01,Discharged
-ADM-144,Kiambu,Sub-County Hospital,Cholera,49,2026-05-17,Discharged
-ADM-145,Kiambu,Central Hospital,Diarrhoea,11,2026-09-04,Discharged
-ADM-146,Kiambu,Central Hospital,Cholera,85,2026-08-31,Admitted
-ADM-147,Kiambu,Sub-County Hospital,Cholera,26,2026-01-31,Discharged
-ADM-148,Nakuru,Central Hospital,Cholera,63,2026-02-09,Discharged
-ADM-149,Kisumu,Sub-County Hospital,Cholera,89,2026-08-17,Discharged
-ADM-150,Kiambu,Rural Medical Clinic,Typhoid,86,2026-02-05,Admitted
-ADM-151,Nairobi,Sub-County Hospital,Malaria,59,2026-08-11,Discharged
-ADM-152,Nairobi,Rural Medical Clinic,Respiratory Infection,27,2026-01-06,Admitted
-ADM-153,Nairobi,Sub-County Hospital,Cholera,49,2026-08-08,Discharged
-ADM-154,Nairobi,Central Hospital,Diarrhoea,77,2026-03-16,Admitted
-ADM-155,Nakuru,Sub-County Hospital,Cholera,33,2026-01-04,Critical
-ADM-156,Nairobi,Central Hospital,Diarrhoea,1,2026-05-14,Admitted
-ADM-157,Kiambu,Sub-County Hospital,Typhoid,21,2026-04-28,Admitted
-ADM-158,Mombasa,Sub-County Hospital,Diarrhoea,55,2026-04-04,Discharged
-ADM-159,Nairobi,County Health Centre,Respiratory Infection,6,2026-03-03,Discharged
-ADM-160,Nakuru,Central Hospital,Malaria,81,2026-07-13,Discharged
-ADM-161,Nakuru,County Health Centre,Diarrhoea,69,2026-07-22,Discharged
-ADM-162,Nairobi,Central Hospital,Diarrhoea,5,2026-01-26,Discharged
-ADM-163,Mombasa,County Health Centre,Malaria,3,2026-06-22,Discharged
-ADM-164,Nairobi,Rural Medical Clinic,Respiratory Infection,53,2026-10-27,Discharged
-ADM-165,Nakuru,Sub-County Hospital,Cholera,23,2026-05-13,Discharged
-ADM-166,Kisumu,Central Hospital,Diarrhoea,53,2026-04-28,Admitted
-ADM-167,Kiambu,Central Hospital,Malaria,37,2026-10-02,Discharged
-ADM-168,Nakuru,Sub-County Hospital,Typhoid,74,2026-07-31,Admitted
-ADM-169,Nairobi,Central Hospital,Malaria,74,2026-08-13,Admitted
-ADM-170,Kiambu,Central Hospital,Typhoid,83,2026-01-20,Critical
-ADM-171,Nairobi,County Health Centre,Respiratory Infection,17,2026-04-23,Discharged
-ADM-172,Nairobi,Central Hospital,Cholera,85,2026-05-20,Admitted
-ADM-173,Kisumu,Rural Medical Clinic,Malaria,78,2026-02-16,Critical
-ADM-174,Kiambu,Rural Medical Clinic,Diarrhoea,73,2026-01-01,Critical
-ADM-175,Kiambu,Sub-County Hospital,Respiratory Infection,1,2026-03-31,Discharged
-ADM-176,Kisumu,Central Hospital,Malaria,51,2026-05-22,Discharged
-ADM-177,Nakuru,Sub-County Hospital,Diarrhoea,45,2026-02-07,Discharged
-ADM-178,Nairobi,Rural Medical Clinic,Malaria,77,2026-10-20,Discharged
-ADM-179,Mombasa,Central Hospital,Typhoid,4,2026-05-19,Discharged
-ADM-180,Nairobi,Central Hospital,Malaria,62,2026-09-16,Admitted
-ADM-181,Nairobi,Sub-County Hospital,Malaria,65,2026-06-10,Admitted
-ADM-182,Nakuru,Rural Medical Clinic,Malaria,32,2026-06-27,Discharged
-ADM-183,Nairobi,Central Hospital,Respiratory Infection,34,2026-01-10,Admitted
-ADM-184,Kisumu,Sub-County Hospital,Malaria,72,2026-09-18,Discharged
-ADM-185,Kisumu,Rural Medical Clinic,Diarrhoea,39,2026-05-18,Admitted
-ADM-186,Kiambu,Sub-County Hospital,Typhoid,26,2026-06-21,Critical
-ADM-187,Mombasa,County Health Centre,Typhoid,34,2026-01-13,Discharged
-ADM-188,Nairobi,Central Hospital,Malaria,54,2026-06-17,Discharged
-ADM-189,Nairobi,County Health Centre,Respiratory Infection,3,2026-05-10,Admitted
-ADM-190,Nakuru,Rural Medical Clinic,Respiratory Infection,50,2026-03-25,Discharged
-ADM-191,Kisumu,County Health Centre,Diarrhoea,12,2026-04-11,Discharged
-ADM-192,Mombasa,County Health Centre,Malaria,65,2026-09-30,Admitted
-ADM-193,Kiambu,Rural Medical Clinic,Typhoid,54,2026-09-22,Discharged
-ADM-194,Kisumu,Sub-County Hospital,Respiratory Infection,5,2026-02-07,Admitted
-ADM-195,Kiambu,County Health Centre,Malaria,57,2026-04-04,Discharged
-ADM-196,Nakuru,Sub-County Hospital,Respiratory Infection,17,2026-04-05,Admitted
-ADM-197,Nakuru,County Health Centre,Respiratory Infection,47,2026-11-01,Discharged
-ADM-198,Nairobi,Sub-County Hospital,Typhoid,23,2026-03-10,Critical
-ADM-199,Mombasa,Rural Medical Clinic,Cholera,79,2026-08-24,Admitted
-ADM-200,Kiambu,County Health Centre,Diarrhoea,85,2026-05-17,Discharged
+admission_id,county,facility,disease,age,admission_date,status,patient_token
+ADM-001,Kisumu,Sub-County Hospital,Diarrhoea,88,2026-04-04,Discharged,829ba8ddfce17d4a
+ADM-002,Mombasa,County Health Centre,Malaria,79,2026-04-05,Discharged,b882453d7a9f669a
+ADM-003,Kiambu,County Health Centre,Diarrhoea,30,2026-11-01,Discharged,a52a260fd009aab3
+ADM-004,Kisumu,Sub-County Hospital,Diarrhoea,51,2026-03-10,Admitted,3d57b5f0383510f1
+ADM-005,Kiambu,Central Hospital,Cholera,81,2026-08-24,Admitted,2834c2856cf3f52b
+ADM-006,Nakuru,Sub-County Hospital,Cholera,5,2026-05-17,Admitted,bc192ffbf6b5d9cb
+ADM-007,Nakuru,Central Hospital,Cholera,29,2026-03-17,Discharged,a2c9231282697601
+ADM-008,Nairobi,Central Hospital,Diarrhoea,4,2026-02-04,Discharged,57986d290e5ef301
+ADM-009,Mombasa,Central Hospital,Typhoid,10,2026-01-01,Discharged,cb606d366ba9c9b8
+ADM-010,Kiambu,Sub-County Hospital,Diarrhoea,56,2026-10-23,Discharged,9544c3bea3752fcd
+ADM-011,Kisumu,Central Hospital,Typhoid,17,2026-03-01,Admitted,4e71901f0b37a478
+ADM-012,Nakuru,Rural Medical Clinic,Typhoid,74,2026-09-24,Discharged,5eb2a836e465254c
+ADM-013,Nairobi,Sub-County Hospital,Cholera,17,2026-08-17,Discharged,108ed1a6ca9af59f
+ADM-014,Nairobi,Rural Medical Clinic,Respiratory Infection,84,2026-09-27,Discharged,2671a8a3b97a6660
+ADM-015,Kiambu,Central Hospital,Malaria,88,2026-10-13,Discharged,d664752a76c2db72
+ADM-016,Nakuru,County Health Centre,Cholera,69,2026-10-18,Discharged,2ca4ba7ed057ba62
+ADM-017,Mombasa,Central Hospital,Cholera,34,2026-08-01,Discharged,7777c1d6fe504891
+ADM-018,Nakuru,Rural Medical Clinic,Respiratory Infection,6,2026-06-14,Discharged,7b307cd03d75285f
+ADM-019,Kiambu,Rural Medical Clinic,Malaria,53,2026-01-05,Admitted,a3ffdc7dc6c66973
+ADM-020,Kiambu,Sub-County Hospital,Diarrhoea,66,2026-03-19,Admitted,887d8eb88c80f32a
+ADM-021,Nakuru,County Health Centre,Diarrhoea,77,2026-03-03,Discharged,779ef88456a89249
+ADM-022,Kiambu,Sub-County Hospital,Cholera,43,2026-05-12,Discharged,2aa3b70cd0cfd7da
+ADM-023,Nakuru,Rural Medical Clinic,Malaria,75,2026-03-30,Discharged,d2de76e4f24199aa
+ADM-024,Kisumu,Central Hospital,Cholera,23,2026-08-25,Discharged,3c38bcec20762098
+ADM-025,Nakuru,County Health Centre,Typhoid,55,2026-02-11,Discharged,1f6bc7bc59be6c1e
+ADM-026,Nakuru,Central Hospital,Cholera,80,2026-03-30,Discharged,cdadbc8e8da3e3ca
+ADM-027,Kiambu,Central Hospital,Cholera,75,2026-10-23,Discharged,0cbe67fd9c06f9a9
+ADM-028,Kiambu,County Health Centre,Diarrhoea,16,2026-10-22,Discharged,7cbac72c02f0fa87
+ADM-029,Nairobi,Sub-County Hospital,Diarrhoea,8,2026-04-14,Discharged,a1ea907af18bd3a5
+ADM-030,Nairobi,Central Hospital,Diarrhoea,4,2026-01-14,Discharged,98e75b4461e93ca5
+ADM-031,Kisumu,Rural Medical Clinic,Typhoid,4,2026-10-15,Critical,8e0922ffedf94ffb
+ADM-032,Nairobi,Central Hospital,Diarrhoea,56,2026-06-28,Admitted,01f1cf41327cbb60
+ADM-033,Nakuru,County Health Centre,Malaria,25,2026-05-05,Discharged,c9a31bab832d093d
+ADM-034,Kiambu,County Health Centre,Respiratory Infection,67,2026-01-23,Admitted,9f8001d2a8dc661e
+ADM-035,Nairobi,County Health Centre,Malaria,67,2026-03-04,Discharged,ee751be063f1f374
+ADM-036,Nairobi,Sub-County Hospital,Malaria,27,2026-05-23,Admitted,55994748df010972
+ADM-037,Kisumu,Central Hospital,Diarrhoea,32,2026-06-02,Admitted,6880b63a1b432231
+ADM-038,Kisumu,Sub-County Hospital,Respiratory Infection,50,2026-05-25,Discharged,a08f1188c4df8500
+ADM-039,Nakuru,Sub-County Hospital,Respiratory Infection,61,2026-08-13,Discharged,b005c0c4b6499614
+ADM-040,Kiambu,County Health Centre,Respiratory Infection,51,2026-04-14,Discharged,48bb71a7bee381e2
+ADM-041,Kisumu,County Health Centre,Typhoid,19,2026-04-14,Discharged,d62062038589a6e3
+ADM-042,Nairobi,Sub-County Hospital,Diarrhoea,21,2026-02-08,Discharged,3a1c43c242d43037
+ADM-043,Kiambu,Central Hospital,Respiratory Infection,5,2026-07-17,Discharged,15929414e6b77322
+ADM-044,Kiambu,Rural Medical Clinic,Typhoid,82,2026-05-14,Discharged,0f4b199acc81bc4d
+ADM-045,Nairobi,Sub-County Hospital,Cholera,42,2026-03-08,Admitted,ec5e095c27fa6ca8
+ADM-046,Kisumu,Central Hospital,Cholera,61,2026-06-28,Critical,e8c763cdb27aacec
+ADM-047,Nairobi,County Health Centre,Typhoid,22,2026-02-11,Discharged,15bde2ebb4bb34cd
+ADM-048,Kiambu,County Health Centre,Typhoid,21,2026-01-15,Discharged,ccdd0b351d346ced
+ADM-049,Mombasa,Central Hospital,Diarrhoea,70,2026-04-21,Discharged,345150928b5540f7
+ADM-050,Mombasa,Rural Medical Clinic,Diarrhoea,1,2026-06-06,Discharged,d3cd89d957ffb002
+ADM-051,Nakuru,County Health Centre,Cholera,5,2026-10-16,Critical,a47e38531326e6e1
+ADM-052,Nairobi,County Health Centre,Respiratory Infection,12,2026-08-19,Discharged,f501ed0b01af741a
+ADM-053,Nairobi,County Health Centre,Cholera,46,2026-06-06,Discharged,2ccbf69b86a8b3d0
+ADM-054,Nakuru,Central Hospital,Respiratory Infection,34,2026-02-07,Discharged,2a07120d56af57d3
+ADM-055,Nakuru,Sub-County Hospital,Respiratory Infection,49,2026-04-07,Discharged,c7afff2a722d32ff
+ADM-056,Nakuru,County Health Centre,Diarrhoea,78,2026-10-16,Discharged,00b7295e1a5cf25f
+ADM-057,Kiambu,Sub-County Hospital,Malaria,45,2026-09-11,Admitted,e3bd414de0272075
+ADM-058,Nairobi,Rural Medical Clinic,Malaria,27,2026-07-15,Discharged,737f2aa63e65f7d3
+ADM-059,Kiambu,County Health Centre,Typhoid,73,2026-03-27,Discharged,abd5f1d40e97941b
+ADM-060,Nakuru,County Health Centre,Diarrhoea,26,2026-01-10,Discharged,cc7fd850651009d1
+ADM-061,Nairobi,Rural Medical Clinic,Respiratory Infection,47,2026-01-05,Critical,0d1db648adbb42df
+ADM-062,Kiambu,County Health Centre,Malaria,86,2026-05-03,Admitted,816c64edfc357b91
+ADM-063,Kiambu,Sub-County Hospital,Respiratory Infection,56,2026-04-28,Discharged,c519f0db3e1fdf8a
+ADM-064,Nakuru,Central Hospital,Malaria,63,2026-10-21,Discharged,ecd5640e9f33a443
+ADM-065,Nairobi,Sub-County Hospital,Malaria,48,2026-06-08,Discharged,dd8575d04a7767fa
+ADM-066,Nakuru,Central Hospital,Malaria,61,2026-10-30,Discharged,b9c7fa9621bdce25
+ADM-067,Nairobi,Central Hospital,Diarrhoea,81,2026-08-16,Critical,e16b0b2386793e03
+ADM-068,Mombasa,Sub-County Hospital,Cholera,26,2026-08-04,Discharged,f42c5e46083e6f4f
+ADM-069,Kisumu,Sub-County Hospital,Respiratory Infection,36,2026-07-03,Discharged,335e0860a84629d3
+ADM-070,Kisumu,Sub-County Hospital,Diarrhoea,1,2026-01-15,Discharged,058cede1c397839a
+ADM-071,Kisumu,Sub-County Hospital,Diarrhoea,8,2026-06-06,Discharged,d6f6063e95cde61c
+ADM-072,Nakuru,Rural Medical Clinic,Diarrhoea,52,2026-05-16,Discharged,25348b557e2beca2
+ADM-073,Mombasa,County Health Centre,Diarrhoea,79,2026-09-18,Admitted,cec3c4b046c8c7de
+ADM-074,Nairobi,Central Hospital,Diarrhoea,47,2026-06-06,Discharged,d2ce5bf9f49b2a05
+ADM-075,Kiambu,Sub-County Hospital,Typhoid,56,2026-02-16,Discharged,cba7aed282459aa9
+ADM-076,Nairobi,Sub-County Hospital,Respiratory Infection,86,2026-06-22,Discharged,134a1a4c4c2c7606
+ADM-077,Kiambu,Sub-County Hospital,Diarrhoea,14,2026-05-10,Discharged,026caf6dcea85406
+ADM-078,Nairobi,Rural Medical Clinic,Respiratory Infection,28,2026-04-05,Discharged,2a7b1c63489bd17d
+ADM-079,Mombasa,Sub-County Hospital,Typhoid,87,2026-04-25,Discharged,cf43d3e37fdd4bf5
+ADM-080,Kiambu,Sub-County Hospital,Typhoid,78,2026-08-31,Admitted,73a690da7513a4df
+ADM-081,Nakuru,Sub-County Hospital,Respiratory Infection,88,2026-10-19,Discharged,5d287eaa4dfa4b0b
+ADM-082,Nairobi,County Health Centre,Malaria,2,2026-10-09,Discharged,e3a777e0a0cc5372
+ADM-083,Nairobi,Rural Medical Clinic,Cholera,26,2026-10-26,Discharged,39bba77db5b09470
+ADM-084,Kiambu,Sub-County Hospital,Malaria,14,2026-10-10,Discharged,e787cd19105fff99
+ADM-085,Nakuru,Central Hospital,Malaria,59,2026-03-10,Critical,b6ff4a62d925ec29
+ADM-086,Nakuru,Central Hospital,Malaria,56,2026-05-28,Admitted,8e74c0760eed3323
+ADM-087,Mombasa,Central Hospital,Diarrhoea,7,2026-01-11,Discharged,43d9248a9d3903e1
+ADM-088,Nakuru,Rural Medical Clinic,Typhoid,3,2026-09-11,Discharged,36d392092cfb8464
+ADM-089,Nakuru,Rural Medical Clinic,Malaria,23,2026-02-07,Discharged,24b892c78b9ee321
+ADM-090,Nakuru,Central Hospital,Typhoid,18,2026-05-14,Discharged,c8a8c50d7e37c702
+ADM-091,Kisumu,Sub-County Hospital,Respiratory Infection,38,2026-07-19,Discharged,0337702225378702
+ADM-092,Mombasa,Rural Medical Clinic,Cholera,15,2026-01-23,Discharged,18e744fd2ae16536
+ADM-093,Nairobi,Central Hospital,Respiratory Infection,64,2026-10-30,Discharged,e92bc044b3f915e6
+ADM-094,Kiambu,Central Hospital,Respiratory Infection,89,2026-10-29,Discharged,1d4f32be9fe17f36
+ADM-095,Nairobi,Sub-County Hospital,Diarrhoea,28,2026-08-06,Admitted,0aedc727a4d85226
+ADM-096,Mombasa,County Health Centre,Cholera,74,2026-05-21,Discharged,a40b01eeb434afbd
+ADM-097,Kiambu,Rural Medical Clinic,Respiratory Infection,39,2026-04-14,Discharged,7870dbf407ec8bae
+ADM-098,Mombasa,Sub-County Hospital,Respiratory Infection,57,2026-07-29,Admitted,c04c4e9d922d74d4
+ADM-099,Nakuru,Central Hospital,Cholera,17,2026-04-21,Discharged,f8467738d2e1bba9
+ADM-100,Kiambu,Central Hospital,Cholera,86,2026-04-14,Discharged,eed7e5497555392e
+ADM-101,Nakuru,Sub-County Hospital,Respiratory Infection,44,2026-06-20,Discharged,9c3e8ae58885aa94
+ADM-102,Nairobi,Rural Medical Clinic,Cholera,25,2026-05-13,Discharged,d8cc455cf7fb0294
+ADM-103,Nairobi,County Health Centre,Respiratory Infection,17,2026-10-20,Admitted,55363ff68518157c
+ADM-104,Kiambu,County Health Centre,Respiratory Infection,13,2026-05-07,Admitted,c4364d90aea0b82a
+ADM-105,Kiambu,Central Hospital,Diarrhoea,84,2026-04-16,Discharged,7d35017dc7f486c7
+ADM-106,Mombasa,Rural Medical Clinic,Malaria,25,2026-04-02,Discharged,0dbbef4b1614641f
+ADM-107,Mombasa,County Health Centre,Respiratory Infection,68,2026-10-14,Discharged,f6d743f7deecee66
+ADM-108,Nakuru,Rural Medical Clinic,Typhoid,10,2026-02-20,Discharged,f370d99a4a9ea7ac
+ADM-109,Kiambu,Rural Medical Clinic,Malaria,67,2026-01-29,Discharged,4bc5ac8ee97419dc
+ADM-110,Nairobi,Central Hospital,Malaria,18,2026-10-23,Critical,9febae8e5f89c0f8
+ADM-111,Mombasa,County Health Centre,Malaria,86,2026-10-24,Discharged,2b372d81d696c03b
+ADM-112,Mombasa,Sub-County Hospital,Diarrhoea,34,2026-08-02,Critical,967fa31db00e5a23
+ADM-113,Nairobi,Central Hospital,Respiratory Infection,8,2026-09-24,Discharged,8b0c2e430a7972e5
+ADM-114,Mombasa,County Health Centre,Diarrhoea,40,2026-09-14,Discharged,a6c23918d909e6ed
+ADM-115,Nakuru,County Health Centre,Respiratory Infection,83,2026-10-29,Discharged,a5f9a6b5280bfdd2
+ADM-116,Kiambu,County Health Centre,Diarrhoea,42,2026-04-11,Admitted,2f2eb236392b82a3
+ADM-117,Nairobi,County Health Centre,Diarrhoea,41,2026-04-20,Admitted,6b4d581e82044412
+ADM-118,Kiambu,County Health Centre,Typhoid,6,2026-07-01,Admitted,9c8bd0024f7445ea
+ADM-119,Mombasa,Rural Medical Clinic,Diarrhoea,52,2026-01-01,Discharged,34d6ba8c151bfe9e
+ADM-120,Mombasa,Central Hospital,Cholera,26,2026-02-24,Discharged,316bb9fc2301d943
+ADM-121,Nairobi,Rural Medical Clinic,Typhoid,64,2026-05-29,Admitted,590f9304128b3e0f
+ADM-122,Nakuru,Sub-County Hospital,Diarrhoea,59,2026-05-17,Discharged,76e17b468d63745c
+ADM-123,Kisumu,County Health Centre,Malaria,56,2026-07-21,Discharged,ba644c6e5459ff16
+ADM-124,Nairobi,Central Hospital,Cholera,59,2026-04-27,Discharged,e0a6c804876329a1
+ADM-125,Kisumu,County Health Centre,Cholera,70,2026-06-03,Critical,73b9be09655a570a
+ADM-126,Kisumu,Central Hospital,Cholera,33,2026-10-18,Critical,2915186caaa849a0
+ADM-127,Nakuru,Rural Medical Clinic,Typhoid,53,2026-03-04,Discharged,161374f5ceff4e58
+ADM-128,Kisumu,Central Hospital,Diarrhoea,22,2026-09-01,Admitted,80b14953fa0aaa82
+ADM-129,Kisumu,Sub-County Hospital,Diarrhoea,21,2026-01-25,Critical,0c47a2a909b22d0c
+ADM-130,Nakuru,Sub-County Hospital,Malaria,70,2026-03-31,Discharged,9421906d8f3640c0
+ADM-131,Kisumu,Central Hospital,Malaria,70,2026-03-16,Discharged,f22eb3ba4d1e8d3d
+ADM-132,Kisumu,Central Hospital,Cholera,4,2026-10-21,Critical,ab32fe50ae1632b2
+ADM-133,Kisumu,Central Hospital,Malaria,75,2026-07-29,Discharged,4941c1ad8c75a482
+ADM-134,Nairobi,Central Hospital,Typhoid,62,2026-01-17,Discharged,dcab2fbfc4f6d9ad
+ADM-135,Nairobi,Sub-County Hospital,Diarrhoea,62,2026-05-08,Discharged,e2ea27fb021da256
+ADM-136,Nairobi,County Health Centre,Cholera,24,2026-09-08,Critical,678d570ed9ed290b
+ADM-137,Nakuru,Central Hospital,Malaria,55,2026-06-28,Critical,e928329aac29f12c
+ADM-138,Mombasa,Central Hospital,Typhoid,9,2026-07-01,Critical,02435752552506e5
+ADM-139,Kisumu,Sub-County Hospital,Typhoid,3,2026-06-01,Discharged,e10f62d0baba1966
+ADM-140,Kisumu,Sub-County Hospital,Malaria,31,2026-01-25,Admitted,aef2fb8c17f890d3
+ADM-141,Nakuru,Rural Medical Clinic,Diarrhoea,40,2026-06-29,Admitted,87a0d47d256786eb
+ADM-142,Kisumu,Central Hospital,Malaria,36,2026-07-17,Discharged,7ecde4598fc16abb
+ADM-143,Nairobi,Rural Medical Clinic,Cholera,24,2026-06-10,Admitted,d0a19acfab977748
+ADM-144,Mombasa,Sub-County Hospital,Malaria,6,2026-06-26,Discharged,aa4493df15d3ae32
+ADM-145,Kiambu,Sub-County Hospital,Typhoid,66,2026-10-12,Discharged,578527de296cb636
+ADM-146,Kisumu,County Health Centre,Malaria,84,2026-03-04,Discharged,e39632da6172d745
+ADM-147,Nairobi,Central Hospital,Diarrhoea,75,2026-05-30,Discharged,5bb6edabff2a060d
+ADM-148,Kiambu,Rural Medical Clinic,Respiratory Infection,4,2026-06-03,Discharged,2738378387264fde
+ADM-149,Mombasa,Sub-County Hospital,Malaria,79,2026-06-05,Discharged,ab91dacc887a06ad
+ADM-150,Kiambu,Sub-County Hospital,Diarrhoea,6,2026-02-18,Discharged,16d7a5a42417963c
+ADM-151,Nairobi,Rural Medical Clinic,Diarrhoea,51,2026-03-25,Admitted,be63238478d6b948
+ADM-152,Kiambu,County Health Centre,Typhoid,62,2026-06-26,Discharged,ed510e65b98d44b3
+ADM-153,Nakuru,Sub-County Hospital,Diarrhoea,57,2026-05-28,Discharged,d942bfa833e206ac
+ADM-154,Kiambu,Central Hospital,Diarrhoea,66,2026-04-28,Discharged,8bc09eaad9649889
+ADM-155,Kisumu,Sub-County Hospital,Diarrhoea,79,2026-03-04,Admitted,44867087fc7b7ab6
+ADM-156,Kisumu,Central Hospital,Diarrhoea,75,2026-07-08,Discharged,7394cf6b9093604a
+ADM-157,Nakuru,Rural Medical Clinic,Cholera,8,2026-02-18,Discharged,01bd28bedbc57c63
+ADM-158,Nairobi,Central Hospital,Cholera,26,2026-09-14,Admitted,1cd8603ce8db5a3a
+ADM-159,Kisumu,Rural Medical Clinic,Typhoid,51,2026-08-12,Discharged,d4a59be209c922d3
+ADM-160,Mombasa,Central Hospital,Malaria,45,2026-05-21,Discharged,635f6d2789af0c0b
+ADM-161,Kisumu,Rural Medical Clinic,Diarrhoea,44,2026-08-03,Discharged,9293a02295bdd0bb
+ADM-162,Kisumu,Central Hospital,Malaria,5,2026-07-30,Admitted,5aa82baa74de0c48
+ADM-163,Nairobi,County Health Centre,Malaria,70,2026-02-01,Discharged,4f072c1173154660
+ADM-164,Kiambu,Central Hospital,Typhoid,26,2026-06-07,Admitted,086c0efc7b57a3e2
+ADM-165,Kisumu,Central Hospital,Diarrhoea,68,2026-10-12,Discharged,7782f5f171dcc502
+ADM-166,Nakuru,County Health Centre,Diarrhoea,19,2026-11-01,Critical,79218286643bf504
+ADM-167,Kiambu,Sub-County Hospital,Respiratory Infection,84,2026-10-13,Admitted,72d65a0d05076d50
+ADM-168,Mombasa,Sub-County Hospital,Malaria,20,2026-05-24,Critical,27e4f7ef467e06d7
+ADM-169,Nairobi,Central Hospital,Malaria,12,2026-01-19,Discharged,5a3b7e7013243723
+ADM-170,Mombasa,County Health Centre,Cholera,47,2026-01-18,Admitted,9f18332aec5d6e34
+ADM-171,Kiambu,Central Hospital,Respiratory Infection,1,2026-09-14,Discharged,348746906010d90e
+ADM-172,Kiambu,Rural Medical Clinic,Cholera,14,2026-03-19,Discharged,895562adfbdded3a
+ADM-173,Kiambu,Rural Medical Clinic,Cholera,64,2026-06-24,Discharged,dd81bf52ff61e658
+ADM-174,Mombasa,Central Hospital,Cholera,38,2026-07-13,Admitted,5d199e4ab06b7c69
+ADM-175,Kiambu,Sub-County Hospital,Typhoid,37,2026-04-23,Critical,94b860df7c23310c
+ADM-176,Mombasa,Sub-County Hospital,Typhoid,11,2026-04-24,Admitted,fca7beaabd7ee9a0
+ADM-177,Kiambu,Central Hospital,Cholera,77,2026-08-10,Discharged,e701f1cb26dfd3fa
+ADM-178,Nakuru,Central Hospital,Respiratory Infection,3,2026-06-15,Discharged,fac0b2221acdc7ce
+ADM-179,Kiambu,Rural Medical Clinic,Malaria,33,2026-05-12,Admitted,ebe6c6fdd1ba441d
+ADM-180,Mombasa,Sub-County Hospital,Respiratory Infection,6,2026-09-21,Discharged,7149555a05da67d8
+ADM-181,Kisumu,Central Hospital,Diarrhoea,50,2026-02-24,Discharged,204a3e1b0b903282
+ADM-182,Kiambu,Rural Medical Clinic,Typhoid,10,2026-05-11,Discharged,02b0546848f16b6c
+ADM-183,Kisumu,Sub-County Hospital,Malaria,5,2026-10-15,Discharged,7b1456131348e782
+ADM-184,Nakuru,County Health Centre,Malaria,23,2026-09-23,Discharged,5dbc29f5caef0b7e
+ADM-185,Nairobi,Rural Medical Clinic,Diarrhoea,10,2026-06-11,Discharged,7d847033f28ba30e
+ADM-186,Nakuru,Sub-County Hospital,Diarrhoea,44,2026-03-28,Discharged,575a09fc1666e1cd
+ADM-187,Kiambu,Sub-County Hospital,Cholera,2,2026-02-24,Discharged,9aa7db2efcfc3554
+ADM-188,Kisumu,Rural Medical Clinic,Typhoid,13,2026-10-15,Critical,7f283e7bd73d14ca
+ADM-189,Kisumu,County Health Centre,Typhoid,40,2026-06-27,Discharged,395ddef86bc31647
+ADM-190,Mombasa,Rural Medical Clinic,Respiratory Infection,2,2026-01-08,Discharged,88155068bfcb9306
+ADM-191,Kisumu,Sub-County Hospital,Cholera,84,2026-09-04,Discharged,d5f9bd878862ff27
+ADM-192,Mombasa,Central Hospital,Cholera,65,2026-09-12,Discharged,e7c2e6d1259cdb4f
+ADM-193,Nairobi,Central Hospital,Cholera,63,2026-02-23,Critical,dffb2c34454d2b12
+ADM-194,Kiambu,Rural Medical Clinic,Cholera,73,2026-09-06,Admitted,ab832d3d92388219
+ADM-195,Mombasa,Sub-County Hospital,Typhoid,17,2026-08-27,Discharged,b497ec12089bd10a
+ADM-196,Nairobi,Central Hospital,Typhoid,9,2026-08-17,Discharged,b9290de753343f60
+ADM-197,Kisumu,Sub-County Hospital,Cholera,75,2026-03-08,Admitted,670992f616c0ec4b
+ADM-198,Kisumu,Rural Medical Clinic,Respiratory Infection,15,2026-02-20,Critical,a5022287d25b3444
+ADM-199,Nairobi,Central Hospital,Malaria,24,2026-04-07,Discharged,e6712318e7beb548
+ADM-200,Kisumu,Sub-County Hospital,Malaria,38,2026-04-02,Discharged,3416446293a612c3
+ADM-201,Kisumu,Sub-County Hospital,Cholera,3,2026-10-24,Admitted,9c1b78313b54d74c
+ADM-202,Kisumu,Sub-County Hospital,Cholera,6,2026-10-17,Critical,a6810103f794c5f4
+ADM-203,Kisumu,Rural Medical Clinic,Cholera,5,2026-10-10,Critical,4a84350afcd9b5bf
+ADM-204,Kisumu,Rural Medical Clinic,Cholera,5,2026-10-24,Admitted,7bb502a5228a5d75
+ADM-205,Kisumu,Sub-County Hospital,Cholera,54,2026-10-10,Admitted,0e6516c001c3c996
+ADM-206,Kisumu,Rural Medical Clinic,Cholera,47,2026-10-10,Admitted,7bd2c871187d107b
+ADM-207,Kisumu,Sub-County Hospital,Cholera,49,2026-10-13,Admitted,819fd8e0105e7847
+ADM-208,Kisumu,Rural Medical Clinic,Cholera,9,2026-10-20,Admitted,b696102a347264ee
+ADM-209,Kisumu,Sub-County Hospital,Cholera,20,2026-10-22,Critical,1fcfd6733249e50f
