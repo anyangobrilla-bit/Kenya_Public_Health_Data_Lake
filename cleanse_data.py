@@ -1,5 +1,5 @@
 # ==========================================================
-# KENYAN PUBLIC HEALTH DATA LAKE
+# AFYA DATA HUB: KENYAN PUBLIC HEALTH DATA LAKE
 # STEP 2: CLEANSED ZONE (VALIDATE, STANDARDISE, PSEUDONYMISE)
 # ==========================================================
 # Reads data/raw/, never edits it, and writes:

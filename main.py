@@ -1,5 +1,5 @@
 # ==========================================================
-# KENYAN PUBLIC HEALTH DATA LAKE
+# AFYA DATA HUB: KENYAN PUBLIC HEALTH DATA LAKE
 # STEP 1: RAW ZONE INGESTION (SIMULATED SOURCES)
 # ==========================================================
 # Simulates three daily feeds from five counties and lands them, unchanged,

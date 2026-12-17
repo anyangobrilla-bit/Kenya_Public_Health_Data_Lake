@@ -1,5 +1,5 @@
 # ==========================================================
-# KENYAN PUBLIC HEALTH DATA LAKE
+# AFYA DATA HUB: KENYAN PUBLIC HEALTH DATA LAKE
 # STEP 3: CURATED ZONE AND OUTBREAK DETECTION
 # ==========================================================
 # Builds aggregated tables in data/curated/ and runs two outbreak checks:

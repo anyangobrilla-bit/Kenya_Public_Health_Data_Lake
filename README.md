@@ -1,6 +1,6 @@
 # Kenya public health data lake
 
-A small working data lake for a fictional Kenyan public health organisation. It takes in hospital admissions, vaccination records and water-quality sensor readings from five counties (Nairobi, Mombasa, Kisumu, Nakuru and Kiambu), moves them through raw, cleansed and curated zones, and checks for disease outbreaks.
+A small working data lake for Afya Data Hub, a fictional Kenyan public health organisation. It takes in hospital admissions, vaccination records and water-quality sensor readings from five counties (Nairobi, Mombasa, Kisumu, Nakuru and Kiambu), moves them through raw, cleansed and curated zones, and checks for disease outbreaks.
 
 The full architecture, covering ingestion tools, cloud vs on-premises, governance under Kenya's Data Protection Act and Digital Health Act, and production SQL, is in `Kenya_Public_Health_Data_Lake_Report.pdf`.
 

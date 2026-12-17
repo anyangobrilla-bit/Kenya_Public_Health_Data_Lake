@@ -1,4 +1,4 @@
--- Outbreak detection queries for the curated zone (Spark SQL / Trino).
+-- Afya Data Hub: outbreak detection queries for the curated zone (Spark SQL / Trino).
 -- Each source is aggregated before it is joined, so no case is counted twice.
 
 -- Query 1: unusual rise in cases by sub-county
