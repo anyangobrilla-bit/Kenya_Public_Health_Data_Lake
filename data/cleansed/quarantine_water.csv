@@ -1,0 +1,4 @@
+sensor_id,county,ph_level,turbidity_ntu,coliform_present,timestamp,reject_reason
+WTR-083,Kiambu,14.8,8.61,No,2026-05-27,pH outside 0-14 (sensor fault)
+WTR-092,Mombasa,-1.0,6.76,No,2026-10-12,pH outside 0-14 (sensor fault)
+WTR-115,Nakuru,15.2,1.38,No,2026-08-01,pH outside 0-14 (sensor fault)

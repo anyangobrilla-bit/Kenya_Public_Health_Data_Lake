@@ -1,0 +1,144 @@
+county,disease,month,cases
+Kiambu,Cholera,2026-02,1
+Kiambu,Cholera,2026-03,1
+Kiambu,Cholera,2026-04,1
+Kiambu,Cholera,2026-05,1
+Kiambu,Cholera,2026-06,1
+Kiambu,Cholera,2026-08,2
+Kiambu,Cholera,2026-09,1
+Kiambu,Cholera,2026-10,1
+Kiambu,Diarrhoea,2026-02,1
+Kiambu,Diarrhoea,2026-03,1
+Kiambu,Diarrhoea,2026-04,3
+Kiambu,Diarrhoea,2026-05,1
+Kiambu,Diarrhoea,2026-10,2
+Kiambu,Diarrhoea,2026-11,1
+Kiambu,Malaria,2026-01,2
+Kiambu,Malaria,2026-05,2
+Kiambu,Malaria,2026-09,1
+Kiambu,Malaria,2026-10,2
+Kiambu,Respiratory Infection,2026-01,1
+Kiambu,Respiratory Infection,2026-04,3
+Kiambu,Respiratory Infection,2026-05,1
+Kiambu,Respiratory Infection,2026-06,1
+Kiambu,Respiratory Infection,2026-07,1
+Kiambu,Respiratory Infection,2026-09,1
+Kiambu,Respiratory Infection,2026-10,2
+Kiambu,Typhoid,2026-01,1
+Kiambu,Typhoid,2026-02,1
+Kiambu,Typhoid,2026-03,1
+Kiambu,Typhoid,2026-04,1
+Kiambu,Typhoid,2026-05,2
+Kiambu,Typhoid,2026-06,2
+Kiambu,Typhoid,2026-07,1
+Kiambu,Typhoid,2026-08,1
+Kiambu,Typhoid,2026-10,1
+Kisumu,Cholera,2026-03,1
+Kisumu,Cholera,2026-06,2
+Kisumu,Cholera,2026-08,1
+Kisumu,Cholera,2026-09,1
+Kisumu,Cholera,2026-10,11
+Kisumu,Diarrhoea,2026-01,2
+Kisumu,Diarrhoea,2026-02,1
+Kisumu,Diarrhoea,2026-03,2
+Kisumu,Diarrhoea,2026-04,1
+Kisumu,Diarrhoea,2026-06,2
+Kisumu,Diarrhoea,2026-07,1
+Kisumu,Diarrhoea,2026-08,1
+Kisumu,Diarrhoea,2026-09,1
+Kisumu,Diarrhoea,2026-10,1
+Kisumu,Malaria,2026-01,1
+Kisumu,Malaria,2026-03,2
+Kisumu,Malaria,2026-04,1
+Kisumu,Malaria,2026-07,4
+Kisumu,Malaria,2026-10,1
+Kisumu,Respiratory Infection,2026-02,1
+Kisumu,Respiratory Infection,2026-05,1
+Kisumu,Respiratory Infection,2026-07,2
+Kisumu,Typhoid,2026-03,1
+Kisumu,Typhoid,2026-04,1
+Kisumu,Typhoid,2026-06,2
+Kisumu,Typhoid,2026-08,1
+Kisumu,Typhoid,2026-10,2
+Mombasa,Cholera,2026-01,2
+Mombasa,Cholera,2026-02,1
+Mombasa,Cholera,2026-05,1
+Mombasa,Cholera,2026-07,1
+Mombasa,Cholera,2026-08,2
+Mombasa,Cholera,2026-09,1
+Mombasa,Diarrhoea,2026-01,2
+Mombasa,Diarrhoea,2026-04,1
+Mombasa,Diarrhoea,2026-06,1
+Mombasa,Diarrhoea,2026-08,1
+Mombasa,Diarrhoea,2026-09,2
+Mombasa,Malaria,2026-04,2
+Mombasa,Malaria,2026-05,2
+Mombasa,Malaria,2026-06,2
+Mombasa,Malaria,2026-10,1
+Mombasa,Respiratory Infection,2026-01,1
+Mombasa,Respiratory Infection,2026-07,1
+Mombasa,Respiratory Infection,2026-09,1
+Mombasa,Respiratory Infection,2026-10,1
+Mombasa,Typhoid,2026-01,1
+Mombasa,Typhoid,2026-04,2
+Mombasa,Typhoid,2026-07,1
+Mombasa,Typhoid,2026-08,1
+Nairobi,Cholera,2026-02,1
+Nairobi,Cholera,2026-03,1
+Nairobi,Cholera,2026-04,1
+Nairobi,Cholera,2026-05,1
+Nairobi,Cholera,2026-06,2
+Nairobi,Cholera,2026-08,1
+Nairobi,Cholera,2026-09,2
+Nairobi,Cholera,2026-10,1
+Nairobi,Diarrhoea,2026-01,1
+Nairobi,Diarrhoea,2026-02,2
+Nairobi,Diarrhoea,2026-03,1
+Nairobi,Diarrhoea,2026-04,2
+Nairobi,Diarrhoea,2026-05,2
+Nairobi,Diarrhoea,2026-06,3
+Nairobi,Diarrhoea,2026-08,2
+Nairobi,Malaria,2026-01,1
+Nairobi,Malaria,2026-02,1
+Nairobi,Malaria,2026-03,1
+Nairobi,Malaria,2026-04,1
+Nairobi,Malaria,2026-05,1
+Nairobi,Malaria,2026-06,1
+Nairobi,Malaria,2026-07,1
+Nairobi,Malaria,2026-10,2
+Nairobi,Respiratory Infection,2026-01,1
+Nairobi,Respiratory Infection,2026-04,1
+Nairobi,Respiratory Infection,2026-06,1
+Nairobi,Respiratory Infection,2026-08,1
+Nairobi,Respiratory Infection,2026-09,2
+Nairobi,Respiratory Infection,2026-10,2
+Nairobi,Typhoid,2026-01,1
+Nairobi,Typhoid,2026-02,1
+Nairobi,Typhoid,2026-05,1
+Nairobi,Typhoid,2026-08,1
+Nakuru,Cholera,2026-02,1
+Nakuru,Cholera,2026-03,2
+Nakuru,Cholera,2026-04,1
+Nakuru,Cholera,2026-05,1
+Nakuru,Cholera,2026-10,2
+Nakuru,Diarrhoea,2026-01,1
+Nakuru,Diarrhoea,2026-03,2
+Nakuru,Diarrhoea,2026-05,3
+Nakuru,Diarrhoea,2026-06,1
+Nakuru,Diarrhoea,2026-10,1
+Nakuru,Diarrhoea,2026-11,1
+Nakuru,Malaria,2026-02,1
+Nakuru,Malaria,2026-03,3
+Nakuru,Malaria,2026-05,2
+Nakuru,Malaria,2026-06,1
+Nakuru,Malaria,2026-09,1
+Nakuru,Malaria,2026-10,2
+Nakuru,Respiratory Infection,2026-02,1
+Nakuru,Respiratory Infection,2026-04,1
+Nakuru,Respiratory Infection,2026-06,3
+Nakuru,Respiratory Infection,2026-08,1
+Nakuru,Respiratory Infection,2026-10,2
+Nakuru,Typhoid,2026-02,2
+Nakuru,Typhoid,2026-03,1
+Nakuru,Typhoid,2026-05,1
+Nakuru,Typhoid,2026-09,2

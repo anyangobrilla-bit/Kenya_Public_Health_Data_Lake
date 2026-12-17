@@ -1,151 +1,151 @@
 vax_id,county,facility,vaccine_type,doses_administered,date
-VAX-001,Nakuru,Rural Medical Clinic,Measles,2,2026-02-10
-VAX-002,Nairobi,Central Hospital,Measles,2,2026-04-21
-VAX-003,Kisumu,Rural Medical Clinic,COVID-19,2,2026-01-14
-VAX-004,Nakuru,Sub-County Hospital,COVID-19,1,2026-08-19
-VAX-005,Nairobi,County Health Centre,BCG,1,2026-03-25
-VAX-006,Nairobi,Rural Medical Clinic,BCG,2,2026-05-10
-VAX-007,Kisumu,Rural Medical Clinic,HPV,2,2026-08-19
-VAX-008,Mombasa,Sub-County Hospital,COVID-19,2,2026-05-25
-VAX-009,Nairobi,Rural Medical Clinic,Polio,1,2026-01-28
-VAX-010,Nairobi,Rural Medical Clinic,Measles,1,2026-03-07
-VAX-011,Nakuru,Sub-County Hospital,BCG,1,2026-06-12
-VAX-012,Kiambu,Central Hospital,Measles,2,2026-08-17
-VAX-013,Kisumu,Sub-County Hospital,Measles,1,2026-09-18
-VAX-014,Kisumu,Central Hospital,HPV,2,2026-06-13
-VAX-015,Mombasa,County Health Centre,COVID-19,2,2026-10-28
-VAX-016,Mombasa,Central Hospital,BCG,2,2026-10-30
-VAX-017,Kisumu,Central Hospital,Measles,1,2026-10-14
-VAX-018,Mombasa,County Health Centre,BCG,2,2026-01-10
-VAX-019,Nakuru,Central Hospital,Polio,2,2026-07-14
-VAX-020,Kisumu,Sub-County Hospital,HPV,2,2026-04-28
-VAX-021,Mombasa,Central Hospital,Polio,2,2026-09-27
-VAX-022,Kisumu,County Health Centre,BCG,2,2026-03-21
-VAX-023,Kiambu,Sub-County Hospital,BCG,2,2026-04-03
-VAX-024,Nairobi,County Health Centre,COVID-19,1,2026-09-23
-VAX-025,Kisumu,County Health Centre,Measles,1,2026-09-14
-VAX-026,Nairobi,Rural Medical Clinic,Measles,2,2026-05-13
-VAX-027,Mombasa,Rural Medical Clinic,Polio,2,2026-10-03
-VAX-028,Nairobi,County Health Centre,HPV,2,2026-09-21
-VAX-029,Kisumu,County Health Centre,Measles,2,2026-06-20
-VAX-030,Kiambu,County Health Centre,COVID-19,1,2026-01-01
-VAX-031,Mombasa,Rural Medical Clinic,Polio,1,2026-03-05
-VAX-032,Kisumu,Rural Medical Clinic,Polio,2,2026-10-11
-VAX-033,Mombasa,Central Hospital,COVID-19,2,2026-05-01
-VAX-034,Nakuru,Central Hospital,HPV,1,2026-04-17
-VAX-035,Nairobi,County Health Centre,COVID-19,2,2026-06-24
-VAX-036,Nakuru,Sub-County Hospital,HPV,1,2026-07-23
-VAX-037,Kisumu,Sub-County Hospital,COVID-19,2,2026-06-14
-VAX-038,Kiambu,Rural Medical Clinic,COVID-19,1,2026-11-01
-VAX-039,Mombasa,Rural Medical Clinic,BCG,2,2026-04-30
-VAX-040,Nairobi,Rural Medical Clinic,Polio,1,2026-02-13
-VAX-041,Mombasa,County Health Centre,COVID-19,2,2026-06-05
-VAX-042,Kisumu,Sub-County Hospital,COVID-19,1,2026-07-26
-VAX-043,Mombasa,Central Hospital,Measles,1,2026-04-18
-VAX-044,Nairobi,County Health Centre,Polio,1,2026-09-08
-VAX-045,Kisumu,Central Hospital,Measles,2,2026-05-10
-VAX-046,Mombasa,Central Hospital,Polio,2,2026-10-20
-VAX-047,Kiambu,County Health Centre,Measles,1,2026-01-20
-VAX-048,Kisumu,Central Hospital,COVID-19,2,2026-10-09
-VAX-049,Kisumu,Sub-County Hospital,COVID-19,2,2026-10-12
-VAX-050,Kiambu,Central Hospital,BCG,2,2026-01-01
-VAX-051,Nakuru,Sub-County Hospital,Measles,1,2026-04-29
-VAX-052,Nairobi,Sub-County Hospital,HPV,2,2026-02-04
-VAX-053,Nakuru,Sub-County Hospital,BCG,1,2026-07-17
-VAX-054,Mombasa,Rural Medical Clinic,Measles,1,2026-09-02
-VAX-055,Kiambu,Central Hospital,Measles,2,2026-02-28
-VAX-056,Nakuru,County Health Centre,BCG,1,2026-06-10
-VAX-057,Kisumu,County Health Centre,COVID-19,2,2026-06-28
-VAX-058,Mombasa,Central Hospital,Measles,2,2026-07-25
-VAX-059,Mombasa,Rural Medical Clinic,COVID-19,2,2026-01-12
-VAX-060,Nakuru,Rural Medical Clinic,BCG,2,2026-10-03
-VAX-061,Nakuru,Sub-County Hospital,COVID-19,1,2026-06-30
-VAX-062,Kiambu,Central Hospital,Polio,1,2026-08-30
-VAX-063,Nairobi,Central Hospital,HPV,2,2026-08-04
-VAX-064,Nakuru,County Health Centre,Measles,1,2026-09-08
-VAX-065,Nakuru,Central Hospital,HPV,1,2026-10-26
-VAX-066,Kisumu,Rural Medical Clinic,COVID-19,1,2026-05-06
-VAX-067,Mombasa,Central Hospital,Measles,1,2026-08-05
-VAX-068,Nairobi,County Health Centre,COVID-19,1,2026-10-12
-VAX-069,Kisumu,Sub-County Hospital,Polio,1,2026-07-04
-VAX-070,Kiambu,County Health Centre,BCG,2,2026-02-08
-VAX-071,Kiambu,County Health Centre,Measles,2,2026-08-11
-VAX-072,Nakuru,Sub-County Hospital,Polio,2,2026-07-03
-VAX-073,Nakuru,County Health Centre,Polio,1,2026-06-27
-VAX-074,Kiambu,County Health Centre,Measles,1,2026-10-21
-VAX-075,Nakuru,Central Hospital,COVID-19,1,2026-05-31
-VAX-076,Nairobi,Central Hospital,Polio,2,2026-05-06
-VAX-077,Nakuru,Sub-County Hospital,HPV,2,2026-10-28
-VAX-078,Mombasa,Central Hospital,Polio,1,2026-08-22
-VAX-079,Nakuru,Central Hospital,COVID-19,2,2026-01-08
-VAX-080,Kisumu,County Health Centre,COVID-19,1,2026-05-09
-VAX-081,Nairobi,Rural Medical Clinic,HPV,2,2026-09-21
-VAX-082,Kisumu,Central Hospital,Polio,2,2026-06-06
-VAX-083,Kisumu,Rural Medical Clinic,COVID-19,2,2026-01-05
-VAX-084,Mombasa,Central Hospital,Measles,2,2026-03-27
-VAX-085,Nairobi,Central Hospital,BCG,2,2026-06-24
-VAX-086,Nairobi,Sub-County Hospital,BCG,1,2026-10-17
-VAX-087,Nairobi,Sub-County Hospital,BCG,2,2026-07-12
-VAX-088,Nairobi,Sub-County Hospital,Polio,1,2026-04-29
-VAX-089,Nairobi,Rural Medical Clinic,HPV,2,2026-08-06
-VAX-090,Mombasa,County Health Centre,COVID-19,2,2026-04-24
-VAX-091,Nakuru,Central Hospital,Measles,2,2026-05-25
-VAX-092,Kisumu,Central Hospital,Measles,2,2026-01-26
-VAX-093,Nairobi,Central Hospital,Polio,2,2026-05-16
-VAX-094,Nakuru,Rural Medical Clinic,BCG,2,2026-10-30
-VAX-095,Nakuru,Sub-County Hospital,Polio,2,2026-08-20
-VAX-096,Kisumu,County Health Centre,HPV,1,2026-03-17
-VAX-097,Mombasa,Rural Medical Clinic,HPV,1,2026-10-29
-VAX-098,Kiambu,Sub-County Hospital,COVID-19,1,2026-10-16
-VAX-099,Kiambu,Rural Medical Clinic,COVID-19,1,2026-01-01
-VAX-100,Nakuru,County Health Centre,HPV,2,2026-05-27
-VAX-101,Kisumu,Sub-County Hospital,HPV,1,2026-10-14
-VAX-102,Kiambu,Rural Medical Clinic,HPV,2,2026-05-22
-VAX-103,Nakuru,County Health Centre,Polio,1,2026-02-22
-VAX-104,Mombasa,Central Hospital,HPV,1,2026-10-31
-VAX-105,Kiambu,County Health Centre,Measles,2,2026-03-10
-VAX-106,Nakuru,Central Hospital,BCG,2,2026-03-31
-VAX-107,Nakuru,Rural Medical Clinic,HPV,2,2026-08-08
-VAX-108,Nairobi,Sub-County Hospital,BCG,2,2026-07-11
-VAX-109,Mombasa,Sub-County Hospital,Polio,2,2026-03-04
-VAX-110,Nairobi,Rural Medical Clinic,BCG,1,2026-03-14
-VAX-111,Kisumu,Sub-County Hospital,Polio,2,2026-06-10
-VAX-112,Nairobi,Sub-County Hospital,Measles,2,2026-06-18
-VAX-113,Nairobi,Central Hospital,Polio,2,2026-03-30
-VAX-114,Kiambu,Rural Medical Clinic,Polio,1,2026-06-25
-VAX-115,Nakuru,County Health Centre,COVID-19,2,2026-09-26
-VAX-116,Mombasa,Central Hospital,HPV,1,2026-03-14
-VAX-117,Nairobi,Rural Medical Clinic,HPV,1,2026-09-02
-VAX-118,Mombasa,Central Hospital,Measles,1,2026-03-18
-VAX-119,Nairobi,County Health Centre,Measles,2,2026-06-08
-VAX-120,Kisumu,County Health Centre,HPV,2,2026-04-08
-VAX-121,Nairobi,Rural Medical Clinic,COVID-19,2,2026-04-12
-VAX-122,Kiambu,County Health Centre,HPV,2,2026-05-12
-VAX-123,Nakuru,Central Hospital,COVID-19,2,2026-04-12
-VAX-124,Kisumu,County Health Centre,Measles,1,2026-01-19
-VAX-125,Nairobi,Central Hospital,BCG,1,2026-03-23
-VAX-126,Mombasa,Central Hospital,Measles,2,2026-10-06
-VAX-127,Kisumu,County Health Centre,Measles,1,2026-05-09
-VAX-128,Kisumu,Rural Medical Clinic,Polio,2,2026-03-30
-VAX-129,Nairobi,Sub-County Hospital,Polio,2,2026-08-01
-VAX-130,Kisumu,County Health Centre,Polio,2,2026-05-23
-VAX-131,Mombasa,Central Hospital,Polio,2,2026-03-06
-VAX-132,Kisumu,Central Hospital,COVID-19,2,2026-03-17
-VAX-133,Mombasa,County Health Centre,HPV,2,2026-07-18
-VAX-134,Nairobi,Rural Medical Clinic,BCG,2,2026-05-23
-VAX-135,Nakuru,Rural Medical Clinic,Measles,2,2026-04-03
-VAX-136,Kisumu,Central Hospital,COVID-19,1,2026-11-01
-VAX-137,Nakuru,Central Hospital,BCG,2,2026-08-12
-VAX-138,Mombasa,Rural Medical Clinic,COVID-19,2,2026-10-18
-VAX-139,Kisumu,Sub-County Hospital,COVID-19,1,2026-04-12
-VAX-140,Kiambu,County Health Centre,Measles,2,2026-09-24
-VAX-141,Nakuru,Central Hospital,HPV,2,2026-04-20
-VAX-142,Kisumu,Central Hospital,Polio,2,2026-09-22
-VAX-143,Nakuru,Rural Medical Clinic,HPV,1,2026-01-03
-VAX-144,Kisumu,County Health Centre,Measles,2,2026-03-26
-VAX-145,Nairobi,Rural Medical Clinic,Measles,2,2026-10-09
-VAX-146,Nakuru,County Health Centre,Measles,1,2026-10-31
-VAX-147,Kiambu,County Health Centre,BCG,1,2026-04-27
-VAX-148,Kiambu,County Health Centre,HPV,2,2026-08-09
-VAX-149,Mombasa,Central Hospital,HPV,1,2026-06-03
-VAX-150,Kisumu,Sub-County Hospital,COVID-19,2,2026-06-02
+VAX-001,Kisumu,Sub-County Hospital,HPV,2,2026-04-29
+VAX-002,Nairobi,Rural Medical Clinic,Polio,2,2026-05-29
+VAX-003,Nairobi,Sub-County Hospital,Polio,1,2026-05-30
+VAX-004,Mombasa,Sub-County Hospital,Measles,2,2026-10-20
+VAX-005,Nakuru,County Health Centre,BCG,2,2026-05-23
+VAX-006,Nakuru,Central Hospital,HPV,2,2026-06-09
+VAX-007,Kisumu,Central Hospital,Polio,2,2026-01-11
+VAX-008,Kiambu,Central Hospital,Measles,2,2026-05-18
+VAX-009,Nakuru,Central Hospital,Polio,2,2026-03-19
+VAX-010,Mombasa,Sub-County Hospital,HPV,2,2026-03-18
+VAX-011,Kisumu,Rural Medical Clinic,HPV,1,2026-09-11
+VAX-012,Kisumu,Rural Medical Clinic,COVID-19,1,2026-09-15
+VAX-013,Mombasa,County Health Centre,BCG,1,2026-10-18
+VAX-014,Kiambu,County Health Centre,COVID-19,2,2026-09-20
+VAX-015,Mombasa,Sub-County Hospital,Measles,1,2026-03-26
+VAX-016,Kiambu,Rural Medical Clinic,Polio,2,2026-05-26
+VAX-017,Mombasa,Rural Medical Clinic,Measles,2,2026-02-11
+VAX-018,Mombasa,Central Hospital,HPV,1,2026-05-05
+VAX-019,Nairobi,Sub-County Hospital,COVID-19,2,2026-06-16
+VAX-020,Kisumu,Sub-County Hospital,COVID-19,2,2026-08-29
+VAX-021,Mombasa,Central Hospital,COVID-19,2,2026-10-07
+VAX-022,Mombasa,Sub-County Hospital,Measles,1,2026-07-07
+VAX-023,Nakuru,Sub-County Hospital,HPV,2,2026-10-29
+VAX-024,Kisumu,County Health Centre,Polio,2,2026-01-19
+VAX-025,Nakuru,Rural Medical Clinic,Polio,2,2026-03-09
+VAX-026,Kisumu,Sub-County Hospital,Measles,2,2026-08-06
+VAX-027,Nakuru,County Health Centre,COVID-19,2,2026-04-12
+VAX-028,Mombasa,Rural Medical Clinic,BCG,2,2026-02-11
+VAX-029,Mombasa,Central Hospital,Measles,2,2026-10-15
+VAX-030,Nairobi,County Health Centre,Measles,2,2026-06-16
+VAX-031,Nakuru,County Health Centre,HPV,1,2026-04-19
+VAX-032,Kiambu,Rural Medical Clinic,Polio,2,2026-02-05
+VAX-033,Nairobi,Central Hospital,Measles,2,2026-08-20
+VAX-034,Nakuru,County Health Centre,Measles,2,2026-08-17
+VAX-035,Nakuru,Sub-County Hospital,COVID-19,1,2026-06-13
+VAX-036,Nairobi,Sub-County Hospital,COVID-19,2,2026-03-14
+VAX-037,Mombasa,Sub-County Hospital,BCG,1,2026-05-16
+VAX-038,Nakuru,Central Hospital,HPV,2,2026-03-11
+VAX-039,Mombasa,County Health Centre,BCG,1,2026-07-15
+VAX-040,Nairobi,Sub-County Hospital,COVID-19,2,2026-09-26
+VAX-041,Mombasa,Central Hospital,Polio,2,2026-02-18
+VAX-042,Kisumu,Sub-County Hospital,COVID-19,1,2026-05-10
+VAX-043,Kiambu,Rural Medical Clinic,HPV,2,2026-01-05
+VAX-044,Nakuru,County Health Centre,COVID-19,2,2026-01-27
+VAX-045,Kiambu,County Health Centre,HPV,2,2026-06-09
+VAX-046,Mombasa,Central Hospital,HPV,2,2026-05-29
+VAX-047,Nakuru,Central Hospital,HPV,2,2026-09-21
+VAX-048,Mombasa,County Health Centre,HPV,2,2026-08-18
+VAX-049,Kisumu,Sub-County Hospital,HPV,2,2026-07-19
+VAX-050,Nairobi,Sub-County Hospital,Polio,2,2026-02-19
+VAX-051,Nakuru,Rural Medical Clinic,BCG,1,2026-03-08
+VAX-052,Kisumu,Sub-County Hospital,Measles,2,2026-10-27
+VAX-053,Kisumu,Central Hospital,BCG,2,2026-02-27
+VAX-054,Nakuru,Central Hospital,HPV,2,2026-09-16
+VAX-055,Mombasa,Sub-County Hospital,Polio,2,2026-05-10
+VAX-056,Kisumu,Central Hospital,COVID-19,2,2026-08-03
+VAX-057,Kiambu,County Health Centre,Polio,2,2026-06-21
+VAX-058,Kisumu,County Health Centre,HPV,1,2026-09-15
+VAX-059,Mombasa,Sub-County Hospital,Polio,2,2026-04-12
+VAX-060,Mombasa,County Health Centre,Polio,1,2026-07-28
+VAX-061,Kiambu,County Health Centre,HPV,1,2026-10-18
+VAX-062,Kisumu,Rural Medical Clinic,Polio,1,2026-10-13
+VAX-063,Mombasa,Rural Medical Clinic,Measles,1,2026-04-26
+VAX-064,Nakuru,County Health Centre,Measles,2,2026-09-21
+VAX-065,Nairobi,Sub-County Hospital,Polio,1,2026-05-30
+VAX-066,Nairobi,Rural Medical Clinic,COVID-19,2,2026-10-27
+VAX-067,Nairobi,Central Hospital,HPV,1,2026-02-05
+VAX-068,Kisumu,Central Hospital,Measles,1,2026-10-14
+VAX-069,Kiambu,Central Hospital,COVID-19,1,2026-10-30
+VAX-070,Mombasa,Sub-County Hospital,Polio,1,2026-07-27
+VAX-071,Nakuru,County Health Centre,COVID-19,2,2026-04-16
+VAX-072,Nakuru,Central Hospital,BCG,2,2026-06-07
+VAX-073,Kisumu,Sub-County Hospital,Measles,2,2026-05-01
+VAX-074,Nairobi,Rural Medical Clinic,Polio,2,2026-02-24
+VAX-075,Kisumu,County Health Centre,HPV,1,2026-01-12
+VAX-076,Kiambu,Rural Medical Clinic,Polio,2,2026-05-25
+VAX-077,Kiambu,Sub-County Hospital,HPV,2,2026-05-16
+VAX-078,Mombasa,Central Hospital,Polio,2,2026-01-03
+VAX-079,Mombasa,Central Hospital,COVID-19,1,2026-05-24
+VAX-080,Kiambu,Sub-County Hospital,COVID-19,1,2026-01-30
+VAX-081,Kiambu,Central Hospital,COVID-19,1,2026-08-25
+VAX-082,Kiambu,County Health Centre,BCG,1,2026-10-06
+VAX-083,Kisumu,Sub-County Hospital,HPV,2,2026-04-25
+VAX-084,Kiambu,Rural Medical Clinic,COVID-19,2,2026-04-14
+VAX-085,Nakuru,Sub-County Hospital,BCG,2,2026-04-28
+VAX-086,Nairobi,County Health Centre,HPV,2,2026-01-05
+VAX-087,Kiambu,County Health Centre,Polio,2,2026-09-05
+VAX-088,Nairobi,Sub-County Hospital,BCG,2,2026-05-01
+VAX-089,Kisumu,Sub-County Hospital,Measles,2,2026-10-13
+VAX-090,Nairobi,Central Hospital,BCG,1,2026-05-29
+VAX-091,Kisumu,County Health Centre,BCG,1,2026-03-25
+VAX-092,Nakuru,Sub-County Hospital,HPV,1,2026-08-19
+VAX-093,Kisumu,Sub-County Hospital,Polio,2,2026-10-15
+VAX-094,Kisumu,County Health Centre,Measles,2,2026-06-10
+VAX-095,Mombasa,Sub-County Hospital,COVID-19,1,2026-09-29
+VAX-096,Kiambu,Central Hospital,COVID-19,2,2026-02-07
+VAX-097,Kiambu,County Health Centre,BCG,1,2026-08-14
+VAX-098,Nakuru,Central Hospital,HPV,2,2026-05-22
+VAX-099,Nakuru,Central Hospital,HPV,1,2026-10-19
+VAX-100,Kiambu,Central Hospital,COVID-19,1,2026-05-31
+VAX-101,Mombasa,Central Hospital,Measles,2,2026-04-24
+VAX-102,Kiambu,County Health Centre,Polio,1,2026-08-25
+VAX-103,Mombasa,Central Hospital,Measles,1,2026-03-07
+VAX-104,Nakuru,Central Hospital,Polio,1,2026-09-15
+VAX-105,Nairobi,Sub-County Hospital,COVID-19,2,2026-09-06
+VAX-106,Nakuru,County Health Centre,Polio,2,2026-06-29
+VAX-107,Nakuru,County Health Centre,HPV,1,2026-07-09
+VAX-108,Kisumu,Rural Medical Clinic,BCG,2,2026-06-03
+VAX-109,Kisumu,County Health Centre,BCG,2,2026-07-15
+VAX-110,Kisumu,County Health Centre,COVID-19,1,2026-09-19
+VAX-111,Kisumu,Rural Medical Clinic,HPV,2,2026-05-23
+VAX-112,Mombasa,County Health Centre,Measles,1,2026-04-11
+VAX-113,Kiambu,County Health Centre,HPV,1,2026-09-01
+VAX-114,Nairobi,County Health Centre,BCG,2,2026-01-12
+VAX-115,Nakuru,County Health Centre,BCG,1,2026-08-27
+VAX-116,Mombasa,Rural Medical Clinic,HPV,2,2026-02-18
+VAX-117,Nairobi,County Health Centre,HPV,2,2026-02-11
+VAX-118,Mombasa,County Health Centre,BCG,1,2026-06-15
+VAX-119,Mombasa,Rural Medical Clinic,Measles,2,2026-03-23
+VAX-120,Nakuru,Sub-County Hospital,COVID-19,1,2026-10-18
+VAX-121,Kiambu,Central Hospital,COVID-19,2,2026-06-07
+VAX-122,Kisumu,Sub-County Hospital,HPV,2,2026-08-04
+VAX-123,Kiambu,Rural Medical Clinic,COVID-19,2,2026-06-07
+VAX-124,Nakuru,Central Hospital,BCG,2,2026-05-14
+VAX-125,Nakuru,Rural Medical Clinic,BCG,1,2026-03-08
+VAX-126,Nakuru,Rural Medical Clinic,HPV,2,2026-01-07
+VAX-127,Nairobi,County Health Centre,HPV,2,2026-01-14
+VAX-128,Kiambu,Central Hospital,HPV,2,2026-03-14
+VAX-129,Kiambu,County Health Centre,Measles,2,2026-06-12
+VAX-130,Mombasa,Central Hospital,COVID-19,2,2026-03-07
+VAX-131,Mombasa,Rural Medical Clinic,HPV,1,2026-05-10
+VAX-132,Mombasa,Rural Medical Clinic,Polio,1,2026-07-25
+VAX-133,Nakuru,Sub-County Hospital,Polio,2,2026-10-03
+VAX-134,Kiambu,Central Hospital,BCG,2,2026-09-13
+VAX-135,Nakuru,County Health Centre,COVID-19,2,2026-09-23
+VAX-136,Nairobi,Sub-County Hospital,HPV,2,2026-01-25
+VAX-137,Mombasa,Sub-County Hospital,Polio,1,2026-10-08
+VAX-138,Nakuru,Sub-County Hospital,COVID-19,1,2026-09-10
+VAX-139,Nakuru,County Health Centre,BCG,2,2026-10-16
+VAX-140,Nairobi,Sub-County Hospital,Measles,1,2026-06-13
+VAX-141,Kisumu,County Health Centre,COVID-19,2,2026-04-05
+VAX-142,Kiambu,Sub-County Hospital,COVID-19,2,2026-09-27
+VAX-143,Kisumu,County Health Centre,Measles,2,2026-04-20
+VAX-144,Mombasa,Rural Medical Clinic,COVID-19,1,2026-08-26
+VAX-145,Nakuru,Rural Medical Clinic,BCG,2,2026-01-25
+VAX-146,Nairobi,Rural Medical Clinic,BCG,2,2026-05-21
+VAX-147,Nairobi,Rural Medical Clinic,Measles,2,2026-04-27
+VAX-148,Kiambu,Rural Medical Clinic,HPV,1,2026-01-25
+VAX-149,Kisumu,Sub-County Hospital,Polio,2,2026-03-20
+VAX-150,Kiambu,Sub-County Hospital,HPV,2,2026-03-09
